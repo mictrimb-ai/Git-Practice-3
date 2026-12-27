@@ -1,4 +1,4 @@
-Project Name : Git-Practice-3
+# <img src=".github/project-icon.svg" alt="" width="32" height="32" /> Project Name : Git-Practice-3
 
 Goal : Establish a fundamental setup which others can contribute to on Github. 
 
